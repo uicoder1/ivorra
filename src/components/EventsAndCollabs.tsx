@@ -44,6 +44,14 @@ const EVENTS_AND_COLLABS: EventItem[] = [
     image: '/images/event_amazon_kit.webp',
     objectPos: 'object-center',
   },
+  {
+    id: 'flipkart-gold-seller',
+    tag: 'Flipkart Milestone',
+    title: 'Certified Gold Seller — IVORRA',
+    subtitle: 'Official Flipkart Marketplace Gold Seller recognition for excellence (Sep – Nov 2026).',
+    image: '/images/event_flipkart_gold_seller.webp',
+    objectPos: 'object-top',
+  },
 ]
 
 export default function EventsAndCollabs() {
@@ -69,8 +77,8 @@ export default function EventsAndCollabs() {
           </p>
         </div>
 
-        {/* 4-Card Event & Collab Gallery */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        {/* 5-Card Event & Milestone Gallery */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
           {EVENTS_AND_COLLABS.map((item, index) => (
             <motion.div
               key={item.id}
