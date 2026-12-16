@@ -52,6 +52,38 @@ const EVENTS_AND_COLLABS: EventItem[] = [
     image: '/images/event_flipkart_gold_seller.webp',
     objectPos: 'object-top',
   },
+  {
+    id: 'nla-award-portrait',
+    tag: 'National Leaders Awards 2026',
+    title: 'Excellence in Business Practices',
+    subtitle: 'Mr. Ahmed (IVORRA) honored with the National Leaders Award for Excellence in Business Practices & Sustainable Growth.',
+    image: '/images/event_nla_award_portrait.webp',
+    objectPos: 'object-top',
+  },
+  {
+    id: 'nla-trophy-cert',
+    tag: 'NLA Conference 2026',
+    title: 'Award Trophy & Citation',
+    subtitle: 'Official National Leaders Awards trophy and certificate presented to Mr. Ahmed (IVORRA) in Gurugram.',
+    image: '/images/event_nla_trophy_cert.webp',
+    objectPos: 'object-center',
+  },
+  {
+    id: 'nla-stage-ceremony',
+    tag: 'Indian Excellence Awards',
+    title: 'Awards Stage Felicitation',
+    subtitle: 'IVORRA leadership honored alongside distinguished industry leaders at the National Leaders Awards 2026.',
+    image: '/images/event_nla_stage.webp',
+    objectPos: 'object-[68%_center]',
+  },
+  {
+    id: 'nla-honoree-wall',
+    tag: '12th December 2026 • Gurugram',
+    title: 'Honoree Showcase Wall',
+    subtitle: 'Featured among recognized national business leaders at the 2026 Excellence Awards.',
+    image: '/images/event_nla_wall.webp',
+    objectPos: 'object-top',
+  },
 ]
 
 export default function EventsAndCollabs() {
@@ -77,8 +109,8 @@ export default function EventsAndCollabs() {
           </p>
         </div>
 
-        {/* 5-Card Event & Milestone Gallery */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5">
+        {/* 9-Card Symmetrical 3x3 Event & Milestone Gallery */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {EVENTS_AND_COLLABS.map((item, index) => (
             <motion.div
               key={item.id}
