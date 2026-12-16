@@ -109,19 +109,19 @@ export default function EventsAndCollabs() {
           </p>
         </div>
 
-        {/* 9-Card Symmetrical 3x3 Event & Milestone Gallery */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Compact Event & Milestone Gallery */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">
           {EVENTS_AND_COLLABS.map((item, index) => (
             <motion.div
               key={item.id}
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.45, delay: index * 0.08 }}
+              transition={{ duration: 0.45, delay: index * 0.05 }}
               onClick={() => setSelectedEvent(item)}
               className="group relative rounded-2xl overflow-hidden bg-white border border-gray-200 shadow-xs hover:shadow-md transition-all cursor-pointer flex flex-col"
             >
-              <div className="relative aspect-[3/4] overflow-hidden bg-gray-100">
+              <div className="relative aspect-[4/5] overflow-hidden bg-gray-100">
                 <img
                   src={item.image}
                   alt={item.title}
@@ -131,24 +131,24 @@ export default function EventsAndCollabs() {
                 />
 
                 {/* Subtle top-right zoom badge */}
-                <div className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/55 backdrop-blur-xs text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-                  <ZoomIn className="w-3.5 h-3.5" />
+                <div className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-black/55 backdrop-blur-xs text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                  <ZoomIn className="w-3 h-3" />
                 </div>
 
                 {/* Bottom Gradient & Title */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-4 sm:p-5">
-                  <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-widest text-[#B89758] font-bold mb-1">
-                    <Sparkles className="w-3 h-3" />
-                    {item.tag}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent flex flex-col justify-end p-3 sm:p-3.5">
+                  <span className="inline-flex items-center gap-1 text-[9px] uppercase tracking-wider text-[#B89758] font-bold mb-0.5">
+                    <Sparkles className="w-2.5 h-2.5 shrink-0" />
+                    <span className="truncate">{item.tag}</span>
                   </span>
-                  <h3 className="text-sm sm:text-base text-white font-bold tracking-tight leading-snug">
+                  <h3 className="text-xs sm:text-sm text-white font-bold tracking-tight leading-snug">
                     {item.title}
                   </h3>
                 </div>
               </div>
 
-              <div className="p-4 bg-white border-t border-gray-100 flex-1 flex items-center">
-                <p className="text-xs text-gray-600 leading-relaxed line-clamp-2">
+              <div className="p-3 bg-white border-t border-gray-100 flex-1 flex items-center">
+                <p className="text-[11px] text-gray-600 leading-snug line-clamp-2">
                   {item.subtitle}
                 </p>
               </div>
