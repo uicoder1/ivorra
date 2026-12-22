@@ -123,23 +123,10 @@ export const MARKETPLACES: Marketplace[] = [
     name: 'Myntra',
     tagline: 'Fashion Marketplace Channel',
     logo: 'myntra',
-    url: 'https://www.myntra.com/',
-    verified: false,
-    isPlaceholder: true,
-    description: 'Channel onboarding in progress. Click to register interest or explore our live verified stores on Amazon and Flipkart.',
-    features: ['Curated Premium Fashion', 'Style Catalog In Pipeline', 'Coming Soon Channel'],
-    badgeText: 'Expansion Channel'
-  },
-  {
-    id: 'ajio',
-    name: 'Ajio & Nykaa',
-    tagline: 'Omnichannel Expansion',
-    logo: 'ajio',
-    url: 'https://ivorra.in/',
-    verified: false,
-    isPlaceholder: true,
-    description: 'IVORRA is steadily expanding across India’s premier lifestyle platforms. Stay tuned for official storefront rollouts.',
-    features: ['Boutique Presentation', 'Curated Edit', 'Coming Soon Channel'],
-    badgeText: 'Expansion Channel'
+    url: 'https://www.myntra.com/earrings/ivorra/ivorra-floral-jhumkas-earrings/47364232/buy',
+    verified: true,
+    description: 'Shop verified IVORRA contemporary fashion jewellery and floral jhumkas directly on Myntra.',
+    features: ['Official Brand Listing', 'Curated Fashion Jewellery', 'Pan-India Delivery'],
+    badgeText: 'Verified Listing'
   }
 ]

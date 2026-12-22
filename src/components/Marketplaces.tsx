@@ -46,10 +46,11 @@ const MARKETPLACE_LIST: MarketplaceItem[] = [
     categoryNote: 'Direct Flagship D2C'
   },
   {
-    name: 'Myntra & Ajio',
-    status: 'coming-soon',
+    name: 'Myntra',
+    status: 'available',
+    url: 'https://www.myntra.com/earrings/ivorra/ivorra-floral-jhumkas-earrings/47364232/buy',
     logoType: 'myntra',
-    categoryNote: 'Expansion Pipeline'
+    categoryNote: 'Verified Brand Listing'
   }
 ]
 
@@ -128,8 +129,8 @@ export default function Marketplaces() {
                     </div>
                   )}
                   {item.logoType === 'myntra' && (
-                    <div className="font-sans font-bold text-xl sm:text-2xl text-gray-700 tracking-tight">
-                      Myntra &amp; Ajio
+                    <div className="font-sans font-extrabold text-2xl sm:text-3xl text-[#FF3F6C] tracking-tight">
+                      Myntra
                     </div>
                   )}
                 </div>
